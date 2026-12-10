@@ -1,8 +1,15 @@
 return {
   'nvim-lualine/lualine.nvim',
   dependencies = { 'nvim-tree/nvim-web-devicons' },
-  config = function()
-    local lualine = require 'lualine'
-    lualine.setup()
+  opts = function(_, opts)
+    opts.sections = opts.sections or {}
+    opts.sections.lualine_x = {
+      function()
+        return ' ' .. vim.uv.os_gethostname()
+      end,
+      'encoding',
+      'fileformat',
+      'filetype',
+    }
   end,
 }

@@ -1,7 +1,7 @@
 ---
 description: Backend engineer for implementing and validating project changes
 mode: subagent
-model: ollama/qwen3.6:27b
+model: github-copilot/claude-sonnet-5.5
 permissions:
   - action: edit
     resource: "*"

@@ -1,7 +1,7 @@
 return {
   'mason-org/mason-lspconfig.nvim',
   opts = {
-    ensure_installed = { 'pyright', 'jsonls', 'lua_ls', 'roslyn_ls' },
+    ensure_installed = { 'pyright', 'jsonls', 'lua_ls', 'roslyn_ls', 'clangd' },
     automatic_enable = true,
   },
   dependencies = {
