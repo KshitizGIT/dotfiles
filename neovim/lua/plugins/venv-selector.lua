@@ -2,14 +2,16 @@ return {
   'linux-cultist/venv-selector.nvim',
   dependencies = {
     'neovim/nvim-lspconfig',
-    { 'nvim-telescope/telescope.nvim', branch = 'master', dependencies = { 'nvim-lua/plenary.nvim' } }, -- optional: you can also use fzf-lua, snacks, mini-pick instead.
+    { 'folke/snacks.nvim' },
   },
-  ft = 'python', -- Load when opening Python files
+  ft = 'python',                            -- Load when opening Python files
   keys = {
     { '<leader>v', '<cmd>VenvSelect<cr>' }, -- Open picker on keymap
   },
-  opts = { -- this can be an empty lua table - just showing below for clarity.
-    search = {}, -- if you add your own searches, they go here.
-    options = {}, -- if you add plugin options, they go here.
+  opts = {                                  -- this can be an empty lua table - just showing below for clarity.
+    options = {
+      pickers = 'snacks',                   -- use snacks.nvim for the picker
+    },
+    search = {},                            -- if you add your own searches, they go here.
   },
 }
