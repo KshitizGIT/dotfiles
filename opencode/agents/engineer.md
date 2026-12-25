@@ -1,7 +1,7 @@
 ---
 description: Backend engineer for implementing and validating project changes
 mode: subagent
-model: github-copilot/claude-sonnet-5.5
+model: anthropic/claude-sonnet-5.6
 permissions:
   - action: edit
     resource: "*"

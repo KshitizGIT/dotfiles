@@ -1,7 +1,7 @@
 ---
 description: Primary coordinator for planning and delegating project work
 mode: primary
-model: github-copilot/claude-sonnet-5.5
+model: anthropic/claude-opus-5.6
 permissions:
   - action: edit
     resource: "*"

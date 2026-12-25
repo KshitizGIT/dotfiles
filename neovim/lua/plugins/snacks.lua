@@ -12,6 +12,9 @@ return {
       terminal = { enabled = true }, -- side terminal, used by opencode.nvim
       picker = {
         enabled = true,
+        layout = {
+          preset = 'telescope'
+        },
         ui_select = true, -- replaces telescope-ui-select
         icons = { files = { enabled = vim.g.have_nerd_font == true } },
         sources = {
