@@ -20,4 +20,14 @@ return {
 
     require("mason-lspconfig").setup(opts)
   end,
+  keys = {
+    {
+      "gd",
+      function()
+        vim.lsp.buf.definition()
+      end,
+      desc = "[Go] to [d]efinition"
+    },
+
+  }
 }
