@@ -25,3 +25,4 @@ vim.keymap.set('n', '<leader>Y', [["+Y]])
 
 
 vim.keymap.set('n', '<leader>lf', vim.lsp.buf.format, { desc = '[M]ake [F]ormat' })
+vim.keymap.set('n', "gd", vim.lsp.buf.definition, { desc = '[G]o to [D]efinition' })
